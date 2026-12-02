@@ -9,7 +9,7 @@
     <!-- Site CSS -->
     <link rel="stylesheet" href="/static/css/style.css?v=aoc-button" />
     {% if request.endpoint in ("home", "aoc") %}
-    <link rel="stylesheet" href="/static/css/aoc.css?v=palette-1" />
+    <link rel="stylesheet" href="/static/css/aoc.css?v=music-1" />
     {% endif %}
 
     <!-- KaTeX -->
@@ -92,6 +92,10 @@
             {% endif %}
             {% if not loop.last %}<span class="cs_nav_separator"> / </span>{% endif %}
         {% endfor %}
+        {% if request.endpoint == "aoc" %}
+        <button type="button" id="aoc-music" aria-label="Jingle Bells background music" aria-pressed="false" hidden>♫ Play music</button>
+        <script src="/static/js/aoc-music.js" defer></script>
+        {% endif %}
     </div>
     {% endif %}
 

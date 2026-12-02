@@ -56,3 +56,19 @@
 @media (prefers-reduced-motion: reduce) {
     .aoc-cursor-tree { display: none; }
 }
+
+#aoc-music {
+    margin-inline-start: 0.75rem;
+    padding: 0.25rem 0.65rem;
+    border: 1px solid currentColor;
+    border-radius: 1rem;
+    background: white;
+    color: var(--cs-base-bg-color);
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+#aoc-music[aria-pressed="true"] {
+    background: var(--cs-light-bg-color);
+    color: #243118;
+}
