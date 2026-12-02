@@ -43,6 +43,8 @@
     var oldX = -1, oldY = -1;       // lagging tail point
     var lastMove = 0;
     var rafId = null;
+    var aocTheme = document.documentElement.classList.contains("aoc-theme");
+    var lastTreeTime = -Infinity;
 
     // Pull the palette from CSS so style.css stays the single source of truth.
     // The fade color MUST match the page background, or the trail will wash
@@ -86,6 +88,21 @@
         ctx.lineCap = "round";
         ctx.lineJoin = "round";
         ctx.strokeStyle = CONFIG.color;
+    }
+
+    function dropTree(x, y) {
+        var tree = document.createElement("span");
+        tree.className = "aoc-cursor-tree";
+        tree.setAttribute("aria-hidden", "true");
+        tree.textContent = "🎄";
+        tree.style.left = x + "px";
+        tree.style.top = y + "px";
+        document.body.appendChild(tree);
+        var fall = tree.animate([
+            { transform: "translate(-50%, 0)", opacity: 0.9 },
+            { transform: "translate(-75%, 48px) rotate(15deg)", opacity: 0 }
+        ], { duration: 950, easing: "ease-in" });
+        fall.onfinish = fall.oncancel = function () { tree.remove(); };
     }
 
     function frame(now) {
@@ -137,6 +154,11 @@
         mouseX = e.clientX;
         mouseY = e.clientY;
         lastMove = e.timeStamp;
+        if (aocTheme && e.timeStamp - lastTreeTime >= 140 &&
+                !(reduce && reduce.matches) && document.body.animate) {
+            lastTreeTime = e.timeStamp;
+            dropTree(mouseX, mouseY);
+        }
     }
 
     function onLeave() {

@@ -572,12 +572,3 @@ td.hljs-ln-code {
         grid-template-columns: 1fr;
     }
 }
-
-/* Christmas accent for the Advent of Code button. */
-.btn.christmas-btn {
-    background: #a32331;
-    border: 2px solid #165b3c;
-    box-shadow: inset 0 -3px 0 #7d1925;
-}
-.btn.christmas-btn:hover,
-.btn.christmas-btn:focus-visible { background: #7d1925; }

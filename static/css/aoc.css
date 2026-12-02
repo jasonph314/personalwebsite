@@ -1,0 +1,58 @@
+/* Advent of Code palette and the homepage entry point. */
+.btn.christmas-btn {
+    background: #bc4749;
+    border: 2px solid #a7c957;
+    box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18);
+}
+
+.btn.christmas-btn:hover,
+.btn.christmas-btn:focus-visible {
+    background: #a7c957;
+    border-color: #bc4749;
+    color: #1a1a2e !important;
+}
+
+.aoc-theme {
+    --cs-base-bg-color: #bc4749;
+    --cs-light-bg-color: #a7c957;
+    --cs-tint-bg-color: #f4f8e9;
+    --cs-page-bg-color: #fbfcf6;
+    --cs-trail-color: #a7c957;
+}
+
+.aoc-theme header {
+    border-bottom: 4px solid #a7c957;
+}
+
+.aoc-theme .cs_content_inner h1,
+.aoc-theme .cs_content_inner h2,
+.aoc-theme .cs_content_inner h3 {
+    color: #bc4749;
+}
+
+.aoc-theme .cs_content_inner a,
+.aoc-theme #cs_top_navigation a {
+    color: #bc4749;
+}
+
+.aoc-theme .cs_content_inner a:hover,
+.aoc-theme #cs_top_navigation a:hover {
+    color: #496322;
+}
+
+.aoc-theme .cs_footer {
+    border-top-color: #a7c957;
+}
+
+.aoc-cursor-tree {
+    position: fixed;
+    z-index: 1001;
+    pointer-events: none;
+    user-select: none;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aoc-cursor-tree { display: none; }
+}
