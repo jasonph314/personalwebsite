@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="{% if request.endpoint == 'home' %}home-theme{% elif request.endpoint == 'aoc' %}aoc-theme{% endif %}">
 <head>
     <meta charset="UTF-8" />
     <title>{% block title %}{{ content_header }} — {{ site_title }}{% endblock %}</title>

@@ -572,3 +572,30 @@ td.hljs-ln-code {
         grid-template-columns: 1fr;
     }
 }
+
+/* Christmas accents on the homepage and Advent of Code pages. */
+html.aoc-theme {
+    --cs-base-bg-color: #165b3c;
+    --cs-light-bg-color: #24734f;
+    --cs-tint-bg-color: #e7f1e9;
+    --cs-page-bg-color: #fafbf7;
+    --cs-trail-color: #b32632;
+    --cs-trail-color-end: #248354;
+}
+.home-theme .cs_nav_links a {
+    color: #145334;
+    background: #fff9eb;
+    border: 0;
+    border-radius: 5px;
+    padding: 0.25rem 0.65rem;
+}
+.home-theme .cs_nav_links a:nth-child(2) { color: #9b1c2c; }
+.home-theme .cs_nav_links a:hover,
+.home-theme .cs_nav_links a:focus-visible {
+    background: #e8f2e7;
+    text-decoration: underline;
+}
+.home-theme .cs_content_inner .btn { background: #165b3c; }
+.home-theme .cs_content_inner .btn:nth-child(2) { background: #a32331; }
+.home-theme .cs_content_inner .btn:hover,
+.home-theme .cs_content_inner .btn:focus-visible { background: #374f3c; }

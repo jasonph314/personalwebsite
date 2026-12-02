@@ -61,6 +61,8 @@
     var themeColor = cssVar("--cs-trail-color");
     if (themeColor) CONFIG.color = themeColor;
 
+    var themeColorEnd = cssVar("--cs-trail-color-end");
+
     var themeFade = hexToRGB(cssVar("--cs-page-bg-color"));
     if (themeFade) CONFIG.fade = themeFade;
 
@@ -122,6 +124,12 @@
                 CONFIG.strokeScale * (1 - v / CONFIG.maxVel),
                 CONFIG.strokeMin
             );
+            if (themeColorEnd) {
+                var gradient = ctx.createLinearGradient(oldX, oldY, mouseX, mouseY);
+                gradient.addColorStop(0, CONFIG.color);
+                gradient.addColorStop(1, themeColorEnd);
+                ctx.strokeStyle = gradient;
+            }
             ctx.beginPath();
             ctx.moveTo(oldX, oldY);
             ctx.lineTo(mouseX, mouseY);
