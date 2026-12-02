@@ -5,13 +5,13 @@
 
 /* --- CSS Variables --- */
 :root {
-    --cs-base-bg-color: #7e4fd8;      /* light purple */
+    --cs-base-bg-color: #bc4749;
     --cs-base-font-color: #ffffff;
-    --cs-light-bg-color: #a78bfa;     /* lighter purple for hovers */
-    --cs-light-font-color: #ffffff;
-    --cs-tint-bg-color: #f0eafe;      /* pale purple wash for pills/tags */
-    --cs-page-bg-color: #faf8fd;      /* near-white with a purple cast */
-    --cs-trail-color: #b9a3ee;        /* cursor trail */
+    --cs-light-bg-color: #a7c957;
+    --cs-light-font-color: #243118;
+    --cs-tint-bg-color: #f4f8e9;
+    --cs-page-bg-color: #fbfcf6;
+    --cs-trail-color: #a7c957;
     --cs-max-page-width: 900px;
     --content-padding: 2rem;
 }
@@ -64,8 +64,7 @@ a:hover {
 
 /* --- Rainbow text --- */
 /* Gradient painted through the glyph shapes via background-clip: text,
-   then slid sideways for a shimmer. Stops start/end on the site's
-   purple so it reads as an accent, not a clashing rainbow.
+   then slid sideways for a shimmer. The gradient starts and ends in purple.
 
    When this class marks up a link, put it directly on the <a> (not a
    nested <span>) so the underline below is declared on the same
@@ -91,7 +90,7 @@ a:hover {
    plain colored text does. */
 a.rainbow {
     text-decoration: underline;
-    text-decoration-color: var(--cs-base-bg-color);
+    text-decoration-color: #7e4fd8;
     text-underline-offset: 2px;
 }
 @keyframes rainbow-shift {
@@ -287,7 +286,7 @@ main.cs_body {
     width: 100%;
     box-sizing: border-box;
     aspect-ratio: 16 / 9;
-    border: 1px solid #ddd4ee;
+    border: 1px solid #dce8c7;
     border-radius: 8px;
     overflow: hidden;
     background: #fff;
@@ -368,8 +367,12 @@ main.cs_body {
     transition: background 0.2s;
 }
 .btn:hover {
-    background: var(--cs-light-bg-color);
     text-decoration: none;
+}
+.btn:not(.rainbow):hover,
+.btn:not(.rainbow):focus-visible {
+    background: var(--cs-light-bg-color);
+    color: var(--cs-light-font-color) !important;
 }
 .btn.rainbow,
 .btn.rainbow:hover {
@@ -393,7 +396,7 @@ main.cs_body {
     gap: 2rem;
     margin-bottom: 2.5rem;
     padding: 1.5rem;
-    border: 1px solid #ddd4ee;
+    border: 1px solid #dce8c7;
     border-radius: 10px;
     background: #fff;
 }
@@ -453,7 +456,7 @@ main.cs_body {
 .timeline-divider {
     margin: 0.5rem 0 1.5rem;
     border: 0;
-    border-top: 1px solid #ddd4ee;
+    border-top: 1px solid #dce8c7;
 }
 .resume-timeline-heading + ul {
     margin-top: 0;
@@ -465,7 +468,7 @@ main.cs_body {
 }
 .resume-details > div {
     padding: 1.1rem 1.2rem;
-    border: 1px solid #e5e0ef;
+    border: 1px solid #e4ecd7;
     border-radius: 8px;
     background: #fff;
 }
@@ -534,7 +537,7 @@ td.hljs-ln-code {
 .cs_footer {
     text-align: center;
     background: var(--cs-tint-bg-color);
-    border-top: 1px solid #ddd4ee;
+    border-top: 1px solid #dce8c7;
     padding: 2rem;
     font-size: 0.85rem;
     color: #666;
