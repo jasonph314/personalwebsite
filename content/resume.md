@@ -21,7 +21,6 @@ GPA: 5.0/5.0. I also serve as an Associate Advisor and a Lab Assistant for 6.191
 - **Coursework:**
   - 6.181 Operating Systems Engineering
   - 6.2050 Digital Systems Laboratory (FPGAs!)
-  - 21G.101 Chinese I
   - ~~21M.030 Introduction to Musics of the World~~ ***didn't get this class***
   - ~~21H.281 MIT and Slavery~~ ***had to drop this class cuz of recruiting...***
 - **Activities:**
