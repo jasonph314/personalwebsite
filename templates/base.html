@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="{% if request.endpoint == 'home' %}home-theme{% elif request.endpoint == 'aoc' %}aoc-theme{% endif %}">
+<html lang="en">
 <head>
     <meta charset="UTF-8" />
     <title>{% block title %}{{ content_header }} — {{ site_title }}{% endblock %}</title>
@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Site CSS -->
-    <link rel="stylesheet" href="/static/css/style.css?v=christmas-2" />
+    <link rel="stylesheet" href="/static/css/style.css?v=aoc-button" />
 
     <!-- KaTeX -->
     <link rel="stylesheet" href="/static/css/katex.min.css" />

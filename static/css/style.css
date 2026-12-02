@@ -573,46 +573,11 @@ td.hljs-ln-code {
     }
 }
 
-/* Christmas accents on the homepage and Advent of Code pages. */
-html.aoc-theme {
-    --cs-base-bg-color: #165b3c;
-    --cs-light-bg-color: #24734f;
-    --cs-tint-bg-color: #e7f1e9;
-    --cs-page-bg-color: #fafbf7;
-    --cs-trail-color: #b32632;
-    --cs-trail-color-end: #248354;
-}
-.home-theme .cs_nav_links a {
-    color: #145334;
-    background: #fff9eb;
-    border: 0;
-    border-radius: 5px;
-    padding: 0.25rem 0.65rem;
-}
-.home-theme .cs_nav_links a:nth-child(2) { color: #9b1c2c; }
-.home-theme .cs_nav_links a:hover,
-.home-theme .cs_nav_links a:focus-visible {
-    background: #e8f2e7;
-    text-decoration: underline;
-}
-.home-theme .cs_content_inner .btn { background: #165b3c; }
-.home-theme .cs_content_inner .btn:nth-child(2) { background: #a32331; }
-.home-theme .cs_content_inner .btn:hover,
-.home-theme .cs_content_inner .btn:focus-visible { background: #374f3c; }
-
-/* A little extra holiday cheer for the AoC button and pages. */
-.home-theme .cs_content_inner .christmas-btn {
+/* Christmas accent for the Advent of Code button. */
+.btn.christmas-btn {
     background: #a32331;
     border: 2px solid #165b3c;
     box-shadow: inset 0 -3px 0 #7d1925;
 }
-.home-theme .cs_content_inner .christmas-btn:hover,
-.home-theme .cs_content_inner .christmas-btn:focus-visible { background: #7d1925; }
-.aoc-theme header { border-bottom: 4px solid #b32632; }
-.aoc-theme .cs_content_inner h1 { color: #165b3c; }
-.aoc-theme .cs_content_inner h1::after {
-    content: " ✦";
-    color: #b32632;
-}
-.aoc-theme .cs_content_inner a { color: #a32331; }
-.aoc-theme .cs_content_inner a:hover { color: #165b3c; }
+.btn.christmas-btn:hover,
+.btn.christmas-btn:focus-visible { background: #7d1925; }
