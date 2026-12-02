@@ -599,3 +599,20 @@ html.aoc-theme {
 .home-theme .cs_content_inner .btn:nth-child(2) { background: #a32331; }
 .home-theme .cs_content_inner .btn:hover,
 .home-theme .cs_content_inner .btn:focus-visible { background: #374f3c; }
+
+/* A little extra holiday cheer for the AoC button and pages. */
+.home-theme .cs_content_inner .christmas-btn {
+    background: #a32331;
+    border: 2px solid #165b3c;
+    box-shadow: inset 0 -3px 0 #7d1925;
+}
+.home-theme .cs_content_inner .christmas-btn:hover,
+.home-theme .cs_content_inner .christmas-btn:focus-visible { background: #7d1925; }
+.aoc-theme header { border-bottom: 4px solid #b32632; }
+.aoc-theme .cs_content_inner h1 { color: #165b3c; }
+.aoc-theme .cs_content_inner h1::after {
+    content: " ✦";
+    color: #b32632;
+}
+.aoc-theme .cs_content_inner a { color: #a32331; }
+.aoc-theme .cs_content_inner a:hover { color: #165b3c; }

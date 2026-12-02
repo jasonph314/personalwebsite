@@ -16,7 +16,7 @@ that Course 6 students know all too well.
 <div style="display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem;">
 <a href="/blog/" class="btn">Read Blog</a>
 <a href="/resume/" class="btn">Resume</a>
-<a href="/aoc/" class="btn">Advent of Code</a>
+<a href="/aoc/" class="btn christmas-btn">Advent of Code</a>
 </div>
 
 
